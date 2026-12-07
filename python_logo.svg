@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+<path d="M79 15c-34 0-32 15-32 15v24h34v7H34S15 59 15 91s17 32 17 32h20V99s-1-17 17-17h34s19 0 19-18V34s3-19-43-19z" fill="#3776AB"/>
+<circle cx="65" cy="34" r="5" fill="#fff"/>
+<path d="M81 145c34 0 32-15 32-15v-24H79v-7h47s19 2 19-30-17-32-17-32h-20v24s1 17-17 17H57s-19 0-19 18v30s-3 19 43 19z" fill="#FFD43B"/>
+<circle cx="95" cy="126" r="5" fill="#fff"/>
+</svg>
